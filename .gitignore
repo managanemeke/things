@@ -5,3 +5,6 @@
 !.gitattributes
 !.gitignore
 
+#include-files-on-first-level
+!/readme.md
+
