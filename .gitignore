@@ -1,0 +1,7 @@
+#exclude-all
+*
+
+#include-files-on-every-level
+!.gitattributes
+!.gitignore
+
