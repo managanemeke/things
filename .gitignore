@@ -2,6 +2,7 @@
 *
 
 #include-files-on-every-level
+!.editorconfig
 !.gitattributes
 !.gitignore
 
